@@ -1,4 +1,6 @@
 # roman-nepali-converter
+
+![image alt](https://github.com/sandippradhan063/roman-nepali-converter/blob/ef6bf3e22331c5521bc80462c085ae52e4920108/poster_roman_nepali_converter.png)
 Maile tapai ko lagi roman-nepali-converter skill banaye, file roman-nepali-converter.skill ma chha. Yo skill ko kaam English letter ma lekheko Nepali (jastai "timro nam ke ho?") lai Devanagari ma (तिम्रो नाम के हो?) badalne ho.
 
 Yo skill le:
